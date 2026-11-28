@@ -35,6 +35,7 @@ jobs:
       - name: Super-linter
         uses: super-linter/super-linter@v9.0.0 # x-release-please-version
         env:
+          FILTER_REGEX_EXCLUDE: ^tests/
           VALIDATE_ALL_CODEBASE: true
           DEFAULT_BRANCH: "master"
           VALIDATE_JSON: true

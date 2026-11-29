@@ -17,6 +17,7 @@ jobs:
       # Required to checkout and push automatic lint fixes.
       contents: write
       packages: read
+      actions: write
       # Required for Super-Linter pull request summary comments.
       issues: write
       pull-requests: write

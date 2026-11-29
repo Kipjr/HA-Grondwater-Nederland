@@ -17,6 +17,7 @@ jobs:
       # Required to checkout and push automatic lint fixes.
       contents: write
       packages: read
+      actions: write
       # Required for Super-Linter pull request summary comments.
       issues: write
       pull-requests: write
@@ -35,7 +36,7 @@ jobs:
       - name: Super-linter
         uses: super-linter/super-linter@v9.0.0 # x-release-please-version
         env:
-          FILTER_REGEX_EXCLUDE: ^tests/
+          FILTER_REGEX_EXCLUDE: "test"
           VALIDATE_ALL_CODEBASE: true
           DEFAULT_BRANCH: "master"
           VALIDATE_JSON: true
